@@ -1,7 +1,7 @@
 ## Hi, I'm Andrii
 
 Second-year Computer Science student at AGH University of Krakow.
-Most of what I write is modern C++: data structures, multithreading, testing. Lately I've also been building small tools on top of AI APIs.
+Most of what I write is modern C++: data structures, algorithms and multithreading. Lately I've also been building small tools on top of AI APIs.
 
 I'm looking for an internship, a part-time role or small freelance projects.
 
@@ -21,7 +21,7 @@ I'm looking for an internship, a part-time role or small freelance projects.
 ### Projects
 
 - **Structural optimization engine** (C# / .NET, ILGPU), commercial project, code private under NDA: optimizes material placement and cost on a real construction site using a GPU-accelerated multi-agent optimizer, with automated Excel reporting
-- [SmartPointers](https://github.com/Loomwixx/SmartPointers): thread-safe directed graph on `shared_ptr` / `weak_ptr`, a producer-consumer pipeline, Mermaid import/export with `<regex>`, GoogleTest suite
+- [SmartPointers](https://github.com/Loomwixx/SmartPointers): thread-safe directed graph on `shared_ptr` / `weak_ptr`, a producer-consumer pipeline, Mermaid import/export with `<regex>`
 - [advancedStructures](https://github.com/Loomwixx/advancedStructures): network data structures, custom hashing, packet routing simulation
 - [cpp-classes](https://github.com/Loomwixx/cpp-classes): class hierarchies, Factory pattern, custom iterators, JSON serialization
 - [cpp-dictionary-structures](https://github.com/Loomwixx/cpp-dictionary-structures): custom dictionary with operator overloading, manual memory management and `std::variant` visitors
