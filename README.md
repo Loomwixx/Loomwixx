@@ -13,6 +13,10 @@ I'm looking for an internship, a part-time role or small freelance projects.
 - **Algorithms and data structures**, with a strong math background
 - **Python:** small Telegram bots
 
+### Awards
+
+- Rector's Scholarship for Academic Excellence, AGH University of Krakow (2026/27)
+
 ### Certifications
 
 - Oracle Cloud Infrastructure Certified Foundations Associate (Oracle, 2026)
