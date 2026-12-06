@@ -24,7 +24,7 @@ I'm looking for an internship, a part-time role or small freelance projects.
 
 ### Projects
 
-- **Structural optimization engine** (C# / .NET, ILGPU), commercial project, code private under NDA: optimizes material placement and cost on a real construction site using a GPU-accelerated multi-agent optimizer, with automated Excel reporting
+- **Structural optimization engine** (C# / .NET), commercial team project (2 people, I owned the algorithm), code private under NDA: designs rebar cages for diaphragm walls of a deep excavation. Branch & Bound search with strength checks and 1D bin packing of 11.7 m bars, parallel on CPU with an optional CUDA path (ILGPU), automated Excel reporting. Beat engineer-drawn designs on 3 of 4 wall sections (up to 22% cheaper) and designs a section in seconds
 - [SmartPointers](https://github.com/Loomwixx/SmartPointers): thread-safe directed graph on `shared_ptr` / `weak_ptr`, a producer-consumer pipeline, Mermaid import/export with `<regex>`
 - [advancedStructures](https://github.com/Loomwixx/advancedStructures): network data structures, custom hashing, packet routing simulation
 - [cpp-classes](https://github.com/Loomwixx/cpp-classes): class hierarchies, Factory pattern, custom iterators, JSON serialization
